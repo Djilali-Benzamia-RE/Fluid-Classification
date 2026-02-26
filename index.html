@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang=en>
+<head>
+<meta charset=UTF-8>
+<meta name=viewport content="width=device-width,initial-scale=1">
+<title>FLUID INTELLIGENCE · widescreen · PVT</title>
+<link rel=stylesheet href=https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&display=swap" rel=stylesheet>
+<link rel=stylesheet href=assets/css/styles.css>
+</head>
+<body>
+<div class=glass-container>
+<div class=title-block>
+<div class=title-main>
+<h1><i class="fas fa-oil-well" style=background:linear-gradient(155deg,#0b2f48,#1c608b);-webkit-text-fill-color:transparent></i> FLUID INTELLIGENCE</h1>
+<span class=chip><i class="fas fa-microchip"></i> PVT widescreen</span>
+</div>
+<div class=subtitle>
+<i class="fas fa-book-open"></i> <span>Standing · McCain · Whitson · SPE PRMS 2018</span>
+</div>
+</div>
+<div class=dashboard>
+<div class=input-panel>
+<h3><i class="fas fa-sliders-h"></i> PVT parameters <span>live</span></h3>
+<div class=param-grid>
+<div class=param-row><span class=param-label><i class="fas fa-gas-pump"></i> GOR</span><input type=number id=gor value=2500 step=10><span class=unit><i class="fas fa-cube"></i> scf/bbl</span></div>
+<div class=param-row><span class=param-label><i class="fas fa-weight-hanging"></i> API gravity</span><input type=number id=api value=42 step=0.1><span class=unit><i class="fas fa-tachometer-alt"></i> °API</span></div>
+<div class=param-row><span class=param-label><i class="fas fa-thermometer-half"></i> Reservoir temp</span><input type=number id=tres value=250 step=1><span class=unit><i class="fas fa-temperature-high"></i> °F</span></div>
+<div class=param-row><span class=param-label><i class="fas fa-gauge-high"></i> Reservoir pressure</span><input type=number id=pres value=4500 step=10><span class=unit><i class="fas fa-weight-scale"></i> psi</span></div>
+<div class=param-row><span class=param-label><i class="fas fa-flask"></i> C7+ mole%</span><input type=number id=c7 value=15 step=0.1><span class=unit><i class="fas fa-percent"></i> mol%</span></div>
+</div>
+<div class=action-bar>
+<button class=primary-btn onclick=classify()><i class="fas fa-rocket"></i> run classification</button>
+<div class=mode-picker>
+<select id=mode>
+<option value=engineer><i class="fas fa-user-cog"></i> 👨‍💻 engineer mode</option>
+<option value=executive><i class="fas fa-chart-line"></i> 📊 executive mode</option>
+</select>
+</div>
+</div>
+<p style="font-size:.9rem;color:#2d6591;margin:25px 0 0 18px;display:flex;gap:10px;align-items:center">
+<span style=background:#2077b0;width:10px;height:10px;border-radius:50%></span> real‑time consensus · enriched fluid flags
+<i class="fas fa-droplet"></i> <i class="fas fa-fire"></i>
+</p>
+</div>
+<div class=output-panel>
+<div class=result-card id=output>
+<div style=display:flex;align-items:center;justify-content:center;height:100%;min-height:340px;color:#316e9a;font-size:1.3rem;opacity:.7;flex-direction:column;background:rgba(255,255,255,.4);border-radius:42px>
+<i class="fas fa-oil-can" style=font-size:4rem;margin-bottom:1rem></i>
+<span style=font-weight:300>enter parameters & run classification</span>
+</div>
+</div>
+</div>
+</div>
+<div class=signature-section>
+<span class=signature-label><i class="fas fa-pen-fancy"></i> AUTHORIZED BY</span>
+<span class=handwritten-signature>Djilali Benzamia</span>
+<span class=signature-label><i class="fas fa-certificate"></i> RESERVOIR ENGINEER</span>
+</div>
+<div class=footnote-modern>
+<span><i class="fas fa-flask"></i> <strong>v1.0 widescreen</strong> — intervals after Standing/McCain/Whitson & Brulé · SPE PRMS</span>
+<span class=mono-badge><i class="fas fa-gear"></i> consensus engine · expanded layout</span>
+</div>
+</div>
+<script src=assets/js/script.js></script>
+</body>
+</html>
